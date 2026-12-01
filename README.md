@@ -17,6 +17,7 @@ Análisis del grafo de co-apariciones del Universo Marvel utilizando **Apache Sp
 ## Estructura
 
 - `Proyecto2_Marvel_Superheroes.ipynb`: Notebook principal con el código documentado y las salidas de ejecución.
+- `Presentacion_Proyecto2_Marvel.pdf`: Presentación visual del proyecto y sus resultados.
 - `DATOS/superhero/`: Carpeta local donde se descargan automáticamente `Marvel+Names` y `Marvel+Graph` al ejecutar la primera celda (excluida en `.gitignore`).
 
 ## Ejecución
